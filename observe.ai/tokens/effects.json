@@ -1,0 +1,26 @@
+{
+  "radius-1": {
+    "value": "16px",
+    "description": "Observed 60x on https://observe.ai, https://www.observe.ai/real-time/knowledge-ai, https://observe.ai/about-us, https://www.observe.ai/blog/first-call-resolution-fcr-what-it-is-why-it-matters-and-how-to-improve-it, https://www.observe.ai/customers/verida, https://www.observe.ai/contact-center-glossary/sentiment-analysis",
+    "usageCount": 60,
+    "observedOn": [
+      "https://observe.ai",
+      "https://www.observe.ai/real-time/knowledge-ai",
+      "https://observe.ai/about-us",
+      "https://www.observe.ai/blog/first-call-resolution-fcr-what-it-is-why-it-matters-and-how-to-improve-it",
+      "https://www.observe.ai/customers/verida",
+      "https://www.observe.ai/contact-center-glossary/sentiment-analysis"
+    ]
+  },
+  "radius-2": {
+    "value": "6px",
+    "description": "Observed 20x on https://observe.ai, https://www.observe.ai/real-time/knowledge-ai, https://observe.ai/about-us, https://www.observe.ai/blog/first-call-resolution-fcr-what-it-is-why-it-matters-and-how-to-improve-it",
+    "usageCount": 20,
+    "observedOn": [
+      "https://observe.ai",
+      "https://www.observe.ai/real-time/knowledge-ai",
+      "https://observe.ai/about-us",
+      "https://www.observe.ai/blog/first-call-resolution-fcr-what-it-is-why-it-matters-and-how-to-improve-it"
+    ]
+  }
+}

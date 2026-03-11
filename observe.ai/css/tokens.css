@@ -1,0 +1,56 @@
+/**
+ * SystemMiner Design Tokens
+ * Extracted from: https://observe.ai/
+ * Generated: 2026-03-11T13:27:33.414Z
+ * 
+ * Usage: Import this file in your index.css
+ * All tokens use --sm- prefix for namespacing
+ */
+
+:root {
+  /* ======================== */
+  /* Colors                   */
+  /* ======================== */
+  --sm-color-brand-primary: #9543f6; /* 120x */
+  --sm-color-brand-link: #000310; /* 20x */
+  --sm-color-brand-textprimary: #1a1a1a; /* 60x */
+  --sm-color-brand-background: #f9f9f9; /* 10x */
+  --sm-color-fff: #fff; /* 21x */
+  --sm-color-450: #450; /* 6x */
+  --sm-color-fabc2d: #fabc2d; /* 6x */
+  --sm-color-rgb-0-0-0: rgb(0,0,0); /* 6x */
+  --sm-color-eaeaea: #eaeaea; /* 2x */
+  --sm-color-rgb-8-8-8: rgb(8,8,8); /* 1x */
+  --sm-color-000: #000; /* 1x */
+  --sm-color-f03: #f03; /* 1x */
+
+  /* ======================== */
+  /* Typography               */
+  /* ======================== */
+  --sm-font-family-1: Inter; /* 170x */
+  --sm-font-heading-2: 14px; /* 80x */
+  --sm-font-heading-3: 48px; /* 30x */
+  --sm-font-heading-4: 58px; /* 20x */
+  --sm-font-heading-5: 32px; /* 20x */
+  --sm-font-heading-6: 42px; /* 20x */
+  --sm-font-family-7: Playfair Display; /* 20x */
+  --sm-font-heading-8: 44px; /* 10x */
+
+  /* ======================== */
+  /* Spacing                  */
+  /* ======================== */
+  --sm-spacing-xs: 4px; /* 60x */
+  --sm-spacing-xs-1: 3px; /* 22x */
+  --sm-spacing-md: 15px; /* 4x */
+  --sm-spacing-lg: 20px; /* 4x */
+  --sm-spacing-5: auto; /* 2x */
+  --sm-spacing-3xl: 56.206088992974244%; /* 1x */
+  --sm-spacing-xs-6: 0px; /* 1x */
+
+  /* ======================== */
+  /* Effects                  */
+  /* ======================== */
+  --sm-radius-1: 16px; /* 60x */
+  --sm-radius-2: 6px; /* 20x */
+
+}

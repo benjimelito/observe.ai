@@ -1,0 +1,63 @@
+{
+  "spacing-xs": {
+    "value": "4px",
+    "description": "Observed 60x on https://observe.ai, https://www.observe.ai/real-time/knowledge-ai, https://observe.ai/about-us, https://www.observe.ai/blog/first-call-resolution-fcr-what-it-is-why-it-matters-and-how-to-improve-it, https://www.observe.ai/customers/verida, https://www.observe.ai/contact-center-glossary/sentiment-analysis",
+    "usageCount": 60,
+    "observedOn": [
+      "https://observe.ai",
+      "https://www.observe.ai/real-time/knowledge-ai",
+      "https://observe.ai/about-us",
+      "https://www.observe.ai/blog/first-call-resolution-fcr-what-it-is-why-it-matters-and-how-to-improve-it",
+      "https://www.observe.ai/customers/verida",
+      "https://www.observe.ai/contact-center-glossary/sentiment-analysis"
+    ]
+  },
+  "spacing-xs-1": {
+    "value": "3px",
+    "description": "Observed 22x on https://www.observe.ai/real-time/knowledge-ai",
+    "usageCount": 22,
+    "observedOn": [
+      "https://www.observe.ai/real-time/knowledge-ai"
+    ]
+  },
+  "spacing-md": {
+    "value": "15px",
+    "description": "Observed 4x on https://www.observe.ai/blog/first-call-resolution-fcr-what-it-is-why-it-matters-and-how-to-improve-it",
+    "usageCount": 4,
+    "observedOn": [
+      "https://www.observe.ai/blog/first-call-resolution-fcr-what-it-is-why-it-matters-and-how-to-improve-it"
+    ]
+  },
+  "spacing-lg": {
+    "value": "20px",
+    "description": "Observed 4x on https://www.observe.ai/blog/first-call-resolution-fcr-what-it-is-why-it-matters-and-how-to-improve-it",
+    "usageCount": 4,
+    "observedOn": [
+      "https://www.observe.ai/blog/first-call-resolution-fcr-what-it-is-why-it-matters-and-how-to-improve-it"
+    ]
+  },
+  "spacing-5": {
+    "value": "auto",
+    "description": "Observed 2x on https://www.observe.ai/blog/first-call-resolution-fcr-what-it-is-why-it-matters-and-how-to-improve-it",
+    "usageCount": 2,
+    "observedOn": [
+      "https://www.observe.ai/blog/first-call-resolution-fcr-what-it-is-why-it-matters-and-how-to-improve-it"
+    ]
+  },
+  "spacing-3xl": {
+    "value": "56.206088992974244%",
+    "description": "Observed 1x on https://www.observe.ai/customers/verida",
+    "usageCount": 1,
+    "observedOn": [
+      "https://www.observe.ai/customers/verida"
+    ]
+  },
+  "spacing-xs-6": {
+    "value": "0px",
+    "description": "Observed 1x on https://www.observe.ai/customers/verida",
+    "usageCount": 1,
+    "observedOn": [
+      "https://www.observe.ai/customers/verida"
+    ]
+  }
+}
